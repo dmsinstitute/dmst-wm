@@ -1,0 +1,12 @@
+(a) complex percolation, p = 0.5 + 0.6i
+  n = 1: total measure, same-structure pairing 1.0000   all-history pairing 1.0000
+  n = 2: total measure, same-structure pairing 1.2200   all-history pairing 1.0000
+  n = 3: total measure, same-structure pairing 3.0959   all-history pairing 1.0000
+  n = 4: total measure, same-structure pairing 8.9211   all-history pairing 1.0000
+  n = 5: total measure, same-structure pairing 34.8120   all-history pairing 1.0000
+  event 'the first three distinctions form a chain', evaluated at n = 3: same-structure 0.3721   all-history 0.3721   (|p|^4 = 0.3721)
+  event 'the first three distinctions form a chain', evaluated at n = 4: same-structure 0.5344   all-history 0.3721   (|p|^4 = 0.3721)
+  event 'the first three distinctions form a chain', evaluated at n = 5: same-structure 1.3883   all-history 0.3721   (|p|^4 = 0.3721)
+(b) fixed n = 5, covariant amplitude e^{i theta S(C)}/Lambda per order (S = 4D Benincasa-Dowker action)
+  theta = 0.5: 63 orders. same-structure: every order gets 0.0282, total 1.776, event 'S < 0' (11 orders) 0.310 = 11 x one order;  all-history: total 1.000, event 'S < 0' 0.508
+  theta = 2.0: 63 orders. same-structure: every order gets 0.0245, total 1.544, event 'S < 0' (11 orders) 0.270 = 11 x one order;  all-history: total 1.000, event 'S < 0' 0.862

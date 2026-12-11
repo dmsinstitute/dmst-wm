@@ -1,0 +1,20 @@
+flat: tets 1296 points 216 max relations at a point 14
+   2->3: available 2592 (2.00 per tet), mean |dRC| 544.81, range 544.81 .. 544.81
+   3->2: none available
+   1->4: available 1296 (1.00 per tet), mean |dRC| 785.12, range 785.12 .. 785.12
+   4->1: none available
+hub, moves touching the hub: tets 1376 points 216 max relations at a point 94
+   2->3: available 149 (0.11 per tet), mean |dRC| 1788.26, range 895.58 .. 3483.47
+   3->2: available 69 (0.05 per tet), mean |dRC| 1828.90, range -3381.42 .. -788.15
+   1->4: available 184 (0.13 per tet), mean |dRC| 2676.92, range 2641.28 .. 2704.35
+   4->1: none available
+hub, all moves: tets 1376 points 216 max relations at a point 94
+   2->3: available 2441 (1.77 per tet), mean |dRC| 723.57, range 570.64 .. 944.33
+   3->2: available 69 (0.05 per tet), mean |dRC| 1576.13, range -3360.90 .. -788.90
+   1->4: available 1376 (1.00 per tet), mean |dRC| 1453.41, range 826.12 .. 2698.62
+   4->1: none available
+bumps: tets 2196 points 516 max relations at a point 35
+   2->3: available 2872 (1.31 per tet), mean |dRC| 940.08, range 367.51 .. 1246.18
+   3->2: none available
+   1->4: available 2196 (1.00 per tet), mean |dRC| 1193.14, range 856.92 .. 1485.70
+   4->1: available 216 (0.10 per tet), mean |dRC| 1109.32, range -1318.76 .. -747.09

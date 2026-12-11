@@ -1,0 +1,4 @@
+500 pairs k<=3: 6244 per point 12.5  links 3824  frac with an end within 0.05 of boundary 0.33  spatial dist median 0.457
+1000 pairs k<=3: 18984 per point 19.0  links 11429  frac with an end within 0.05 of boundary 0.3  spatial dist median 0.43
+2000 pairs k<=3: 66242 per point 33.1  links 37459  frac with an end within 0.05 of boundary 0.29  spatial dist median 0.432
+4000 pairs k<=3: 208816 per point 52.2  links 113259  frac with an end within 0.05 of boundary 0.29  spatial dist median 0.428

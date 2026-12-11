@@ -1,0 +1,18 @@
+OVERRIDE = {
+    "Cayley–Hamilton theorem": "In linear algebra, the Cayley–Hamilton theorem (named",
+    "Heine–Borel theorem": "If a set is closed and bounded, then it is compact.",
+    "Nash equilibrium": "John Nash showed that there is a Nash equilibrium",
+    "Löwenheim–Skolem theorem": "It implies that if a countable first-order theory has an infinite model",
+    "Euler characteristic": "Any three-dimensional convex polyhedron's surface has an Euler characteristic",
+    "Momentum": "Momentum depends on the frame of reference",
+    "Kepler's laws of planetary motion": "The three laws state that:",
+    "Photoelectric effect": "The experimental results instead show",
+    "Newton's laws of motion": "Newton's first law expresses the principle of inertia",
+    "Stationary-action principle": "An action principle predicts or explains",
+    "Halting problem": "Alan Turing proved in 1937 that the halting problem is undecidable",
+    "Comparison sort": "A comparison sort must have an average-case lower bound",
+    "Consensus (computer science)": "In a fully asynchronous system there is no consensus solution",
+    "Byzantine fault": "It can be shown that if n is the number of generals in total",
+    "Type system": "When a type mismatch is detected, it is called a type error.",
+    "Public-key cryptography": "Each key pair consists of a public key and a corresponding private key.",
+}

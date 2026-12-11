@@ -1,0 +1,74 @@
+===== draft =====
+-- extremes and noise sweep (n=24)
+graph                                 n    deg    per point   integ
+no relations                         24   0.00        0.000   0.000
+complete                             24  23.00        0.317  -0.903
+random q=0.1                         24   2.58        0.670   0.326
+random q=0.2                         24   4.58        0.827  -0.018
+random q=0.35                        24   8.58        0.627  -0.612
+random q=0.5                         24  11.58        0.513  -0.725
+random q=0.7                         24  15.75        0.412  -0.838
+random q=0.9                         24  21.00        0.337  -0.890
+-- order vs structure vs noise (n=64)
+graph                                 n    deg    per point   integ
+ring                                 64   2.00        0.109  -0.914
+2D lattice 8x8                       64   3.50        0.213  -0.662
+3D lattice 4^3                       64   4.50        0.282  -0.451
+binary tree (63)                     63   1.97        0.165   0.062
+star (64)                            64   1.97        1.008   0.496
+two linked hubs (64)                 64   1.97        0.771   0.486
+modular 4x16                         64   5.00        0.552  -0.216
+random, same n,m as modular          64   5.00        0.600   0.286
+small world WS k=4 p=0.1             64   4.00        0.328  -0.405
+-- rock vs brain: integration as size grows
+graph                                 n    deg    per point   integ
+2D lattice 6x6                       36   3.33        0.338  -0.527
+2D lattice 10x10                    100   3.60        0.145  -0.749
+2D lattice 14x14                    196   3.71        0.079  -0.835
+3D lattice 4^3                       64   4.50        0.282  -0.451
+3D lattice 5^3                      125   4.80        0.176  -0.539
+3D lattice 6^3                      216   5.00        0.114  -0.636
+modular 4x16                         64   5.00        0.552  -0.216
+modular 8x16                        128   5.44        0.432  -0.017
+modular 12x16                       192   5.75        0.352  -0.106
+-- growth, 25 steps: greedy, then e^(dRCD)/Z sampled x2
+  entities 25, relations 26, top degrees [24, 2, 2, 2, 2, 1], diameter 2, loops 2, per point 1.166
+  entities 15, relations 26, top degrees [9, 5, 4, 4, 4, 4], diameter 4, loops 12, per point 1.055
+  entities 15, relations 26, top degrees [9, 6, 5, 4, 4, 3], diameter 4, loops 12, per point 1.059
+===== current =====
+-- extremes and noise sweep (n=24)
+graph                                 n    deg    per point   integ
+no relations                         24   0.00        0.000   0.000
+complete                             24  23.00        0.000   0.000
+random q=0.1                         24   2.58        1.227   0.898
+random q=0.2                         24   4.58       23.514   0.978
+random q=0.35                        24   8.58      412.423   0.986
+random q=0.5                         24  11.58     1415.228   0.985
+random q=0.7                         24  15.75     4173.868   0.988
+random q=0.9                         24  21.00     4969.943   0.991
+-- order vs structure vs noise (n=64)
+graph                                 n    deg    per point   integ
+ring                                 64   2.00        0.153   0.049
+2D lattice 8x8                       64   3.50        1.556   0.199
+3D lattice 4^3                       64   4.50        6.150   0.389
+binary tree (63)                     63   1.97        0.242   0.523
+star (64)                            64   1.97        3.844   0.760
+two linked hubs (64)                 64   1.97        2.794   0.759
+modular 4x16                         64   5.00       34.668   0.546
+random, same n,m as modular          64   5.00       51.080   0.987
+small world WS k=4 p=0.1             64   4.00        2.509   0.335
+-- rock vs brain: integration as size grows
+graph                                 n    deg    per point   integ
+2D lattice 6x6                       36   3.33        1.359   0.312
+2D lattice 10x10                    100   3.60        1.679   0.150
+2D lattice 14x14                    196   3.71        1.826   0.102
+3D lattice 4^3                       64   4.50        6.150   0.389
+3D lattice 5^3                      125   4.80        7.449   0.332
+3D lattice 6^3                      216   5.00        8.388   0.201
+modular 4x16                         64   5.00       34.668   0.546
+modular 8x16                        128   5.44       33.686   0.552
+modular 12x16                       192   5.75       39.512   0.417
+-- growth, 25 steps: greedy, then e^(dRCD)/Z sampled x2
+  entities 27, relations 26, top degrees [26, 1, 1, 1, 1, 1], diameter 2, loops 0, per point 1.533
+  entities 13, relations 26, top degrees [7, 7, 7, 6, 6, 5], diameter 3, loops 14, per point 6.661
+  entities 13, relations 26, top degrees [7, 6, 6, 6, 5, 5], diameter 3, loops 14, per point 6.518

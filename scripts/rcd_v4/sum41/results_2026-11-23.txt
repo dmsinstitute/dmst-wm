@@ -1,0 +1,28 @@
+# spec 43: sum43 runs (exact-row guided population sampler). Columns: averages over the last 50 sweeps; present = dual graph of 4-cliques;
+# history = dual graph of 5-cliques along one ancestral line; ds = walk (spectral) dimension by step range 10-20, 20-40, 40-80, 80-160, 160-320.
+# Flat references: reference2_2026-11-23.txt (4D: 3.71 4.00 4.00 then finite-size drop; never above 4.01). Flat 3D presents: mean distance 6.31 at 384, 7.87 at 750.
+# out4/out5: runs of 2026-11-17 (walker count not stored; scripts of that day used 200). out6: 2026-11-23 (e2 P=50, e3 P=60, e1 P=100, e4 P=60, e6 P=50, e5 P=30).
+b1_N100_r0.1             N3  103.2 N0/N3 0.229 maxdeg  29.9 growth 1.3493+-0.0022 | present: mean dist 4.44 ball exp 3->6 1.64 | history (4119 cells) ds 10-20..160-320: 2.86 3.29 3.17 2.06 1.18
+b1_N200_r0.1             N3  204.3 N0/N3 0.190 maxdeg  41.9 growth 1.3466+-0.0018 | present: mean dist 5.55 ball exp 3->6 2.11 | history (8286 cells) ds 10-20..160-320: 2.82 3.38 3.58 2.88 1.68
+d1_N400_r0.1             N3  403.9 N0/N3 0.156 maxdeg  53.5 growth 1.3486+-0.0014 | present: mean dist 6.51 ball exp 3->6 2.47 | history (16658 cells) ds 10-20..160-320: 2.81 3.42 3.87 3.71 2.47
+e2_N400_r0.1_P50         N3  403.7 N0/N3 0.149 maxdeg  53.6 growth 1.3448+-0.0018 | present: mean dist 6.49 ball exp 3->6 2.47 | history (13864 cells) ds 10-20..160-320: 2.83 3.48 4.01 3.78 2.26
+e3_N400_r0.03            N3  403.5 N0/N3 0.147 maxdeg  53.9 growth 1.3287+-0.0017 | present: mean dist 6.44 ball exp 3->6 2.50 | history (13854 cells) ds 10-20..160-320: 2.81 3.50 4.02 3.75 2.30
+e3_N400_r0.3             N3  403.7 N0/N3 0.152 maxdeg  53.6 growth 1.3890+-0.0017 | present: mean dist 6.48 ball exp 3->6 2.49 | history (13918 cells) ds 10-20..160-320: 2.72 3.34 3.90 3.91 2.58
+b1_N100_r1               N3  100.8 N0/N3 0.282 maxdeg  35.0 growth 1.7039+-0.0032 | present: mean dist 4.70 ball exp 3->6 1.64 | history (4247 cells) ds 10-20..160-320: 2.20 2.60 2.86 2.87 2.36
+b1_N200_r1               N3  202.3 N0/N3 0.226 maxdeg  46.5 growth 1.6728+-0.0050 | present: mean dist 5.67 ball exp 3->6 2.14 | history (8385 cells) ds 10-20..160-320: 2.23 2.76 3.42 3.83 2.96
+d1_N400_r1               N3  401.9 N0/N3 0.194 maxdeg  59.5 growth 1.6705+-0.0033 | present: mean dist 6.81 ball exp 3->6 2.44 | history (16908 cells) ds 10-20..160-320: 2.21 2.71 3.30 3.96 3.91
+d1_N800_r1               N3  801.9 N0/N3 0.158 maxdeg  71.9 growth 1.6542+-0.0027 | present: mean dist 7.85 ball exp 3->6 2.66 | history (33477 cells) ds 10-20..160-320: 2.28 2.83 3.47 4.23 4.52
+b3_r1_be3_N200           N3  204.7 N0/N3 0.205 maxdeg  37.1 growth 0.1577+-0.0012 | present: mean dist 5.53 ball exp 3->6 2.07 | history (9974 cells) ds 10-20..160-320: 2.68 3.34 3.68 3.41 2.39
+d3_r1_be3_N400           N3  404.0 N0/N3 0.186 maxdeg  52.5 growth 0.1389+-0.0007 | present: mean dist 6.98 ball exp 3->6 2.31 | history (20721 cells) ds 10-20..160-320: 2.53 3.17 3.75 3.92 3.18
+d3_r1_be3_N800           N3  803.5 N0/N3 0.158 maxdeg  63.5 growth 0.1281+-0.0005 | present: mean dist 7.96 ball exp 3->6 2.59 | history (40311 cells) ds 10-20..160-320: 2.63 3.31 3.92 4.18 3.65
+b1_N100_r10              N3  100.1 N0/N3 0.348 maxdeg  41.4 growth 8.3581+-0.0183 | present: mean dist 5.09 ball exp 3->6 1.69 | history (4955 cells) ds 10-20..160-320: 1.51 1.55 1.62 1.67 1.76
+b1_N200_r10              N3  201.4 N0/N3 0.298 maxdeg  56.0 growth 8.0083+-0.0327 | present: mean dist 6.09 ball exp 3->6 2.13 | history (9851 cells) ds 10-20..160-320: 1.39 1.46 1.54 1.66 1.83
+d1_N400_r10              N3  400.8 N0/N3 0.254 maxdeg  68.4 growth 7.8760+-0.0363 | present: mean dist 7.09 ball exp 3->6 2.45 | history (19647 cells) ds 10-20..160-320: 1.47 1.53 1.58 1.65 1.75
+d1_N800_r10              N3  801.8 N0/N3 0.223 maxdeg  87.2 growth 7.5242+-0.0180 | present: mean dist 8.54 ball exp 3->6 2.58 | history (39077 cells) ds 10-20..160-320: 1.40 1.49 1.65 1.87 2.14
+b1_N100_r100             N3   99.4 N0/N3 0.329 maxdeg  39.2 growth 77.6494+-0.0833 | present: mean dist 4.75 ball exp 3->6 1.79 | history (5147 cells) ds 10-20..160-320: 1.31 1.32 1.22 1.11 1.06
+b1_N200_r100             N3  200.4 N0/N3 0.284 maxdeg  52.8 growth 74.1650+-0.4973 | present: mean dist 5.85 ball exp 3->6 2.20 | history (10331 cells) ds 10-20..160-320: 1.21 1.17 1.09 1.03 1.03
+d1_N400_r100             N3  401.1 N0/N3 0.299 maxdeg  80.3 growth 76.4280+-0.2021 | present: mean dist 8.21 ball exp 3->6 2.23 | history (20727 cells) ds 10-20..160-320: 1.29 1.28 1.21 1.13 1.07
+e4_N800_r0.3             N3  803.4 N0/N3 0.133 maxdeg  69.1 growth 1.3871+-0.0016 | present: mean dist 7.71 ball exp 3->6 2.67 | history (22174 cells) ds 10-20..160-320: 2.77 3.47 4.04 4.22 3.39
+e1_N800_r0.1             N3  803.6 N0/N3 0.129 maxdeg  68.6 growth 1.3461+-0.0013 | present: mean dist 7.66 ball exp 3->6 2.69 | history (27870 cells) ds 10-20..160-320: 2.78 3.44 4.05 4.18 3.26
+e6_N800_r0.1_rep         N3  803.7 N0/N3 0.129 maxdeg  67.4 growth 1.3447+-0.0012 | present: mean dist 7.75 ball exp 3->6 2.66 | history (27654 cells) ds 10-20..160-320: 2.74 3.40 4.14 4.38 3.31
+e5_N1600_r0.1            N3 1603.4 N0/N3 0.117 maxdeg  80.2 growth 1.3396+-0.0011 | present: mean dist 9.27 ball exp 3->6 2.78 | history (44362 cells) ds 10-20..160-320: 2.83 3.51 4.23 4.56 3.79

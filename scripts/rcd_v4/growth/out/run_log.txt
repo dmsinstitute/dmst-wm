@@ -1,0 +1,25 @@
+d=2 n=250 samples=200 time 1.9s
+d=3 n=250 samples=200 time 1.4s
+d=4 n=250 samples=200 time 1.0s
+d=5 n=250 samples=200 time 1.2s
+d=2 n=500 samples=200 time 9.0s
+d=3 n=500 samples=200 time 8.3s
+d=4 n=500 samples=200 time 4.5s
+d=5 n=500 samples=200 time 3.2s
+d=2 n=1000 samples=200 time 26.8s
+d=3 n=1000 samples=200 time 23.5s
+d=4 n=1000 samples=200 time 13.8s
+d=5 n=1000 samples=200 time 15.5s
+d=2 n=2000 samples=200 time 88.5s
+d=3 n=2000 samples=200 time 71.5s
+d=4 n=2000 samples=200 time 58.6s
+d=5 n=2000 samples=200 time 57.0s
+d=4 n=4000 samples=120 time 174.9s
+d=2 n=4000 samples=120 time 305.3s
+d=5 n=4000 samples=120 time 137.6s
+d=3 n=4000 samples=120 time 181.5s
+d=4 n=8000 samples=60 time 513.9s
+d=2 n=8000 samples=60 time 952.6s
+d=5 n=8000 samples=60 time 463.9s
+d=3 n=8000 samples=60 time 715.0s
+ALLDONE

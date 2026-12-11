@@ -1,0 +1,11 @@
+done scripts/rcd_v4/sum41/out5/d3_r1_be3_N400 line=20721 moves 863869 932712 5106571 4058047 resamples 3949
+done scripts/rcd_v4/sum41/out5/d1_N400_r0.1 line=16658 moves 55824 46443 4480797 4301062 resamples 1255
+done scripts/rcd_v4/sum41/out5/d1_N400_r1 line=16908 moves 1287945 1403931 3362775 2874076 resamples 2127
+done scripts/rcd_v4/sum41/out5/d1_N400_r100 line=20727 moves 5520056 5417888 22802 9768 resamples 3780
+done scripts/rcd_v4/sum41/out5/d1_N400_r10 line=19647 moves 4817053 4920579 422406 255799 resamples 4027
+done scripts/rcd_v4/sum41/out5/d3_r1_be10_N400 line=20474 moves 820426 879809 5093846 4038523 resamples 4042
+done scripts/rcd_v4/sum41/out5/d3_r0.3_be3_N400 line=20543 moves 147219 130357 5754214 4934358 resamples 3918
+done scripts/rcd_v4/sum41/out5/d3_r1_be3_N400s2 line=20683 moves 887243 948989 5069808 4080346 resamples 3545
+done scripts/rcd_v4/sum41/out5/d1_N800_r1 line=33477 moves 2330514 2531158 6944683 5995791 resamples 3600
+done scripts/rcd_v4/sum41/out5/d1_N800_r10 line=39077 moves 9672293 9465615 961283 626270 resamples 11691
+done scripts/rcd_v4/sum41/out5/d3_r1_be3_N800 line=40311 moves 1625258 1833583 9851856 8112794 resamples 5000
